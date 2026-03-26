@@ -1,0 +1,21 @@
+====================================================
+            PROJECT MANIFEST FILE
+====================================================
+
+Project Name  : OSS Capstone Project
+Author        : Aman Singh
+Version       : 1.0
+Date Created  : 2026-03-26
+License       : GPL v2
+
+Description:
+  A capstone project demonstrating Git-based version control and automation using shell scripts
+
+Key Git Commands Used:
+  git init       - Created the repository
+  git add .      - Staged all project files
+  git commit     - Saved files to Git history
+  git push       - Uploaded to GitHub
+
+Generated automatically on : Thu Mar 26 20:38:35 UTC 2026
+====================================================
